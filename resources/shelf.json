@@ -1,0 +1,445 @@
+{
+  "imprint": {
+    "org": "phi-WORKS",
+    "repo": "orders",
+    "title": "Fabrication & Habitat Orders",
+    "subtitle": "Joinery Canons, Dimensional Tolerances, Screw Threads, Kinematics & Ecological Permanence",
+    "domain": "fabrication",
+    "protocol_version": "1.0"
+  },
+  "pillars": {
+    "craft-joinery-canons": {
+      "title": "Craft, Timber Framing & Joinery Treatises",
+      "subtitle": "Historical workshop manuals, geometric joinery plates, and interlocking woodcraft canons",
+      "accent": "#b8860b"
+    },
+    "standards-tolerances-fasteners": {
+      "title": "Preferred Numbers, Threads, Fits & Stock Orders",
+      "subtitle": "Renard R-series, Whitworth & ISO metric threads, ISO 286 limits/fits, and dressed lumber tables",
+      "accent": "#2b5b84"
+    },
+    "kinematics-bom-manufacturing": {
+      "title": "Kinematics, Mechanisms & Assembly Hierarchies",
+      "subtitle": "Reuleaux lower pairs, illustrated mechanism catalogs, STEP geometry, and BOM structures",
+      "accent": "#8b3a3a"
+    },
+    "ecological-habitat-orders": {
+      "title": "Landform, Permaculture & Propagation Orders",
+      "subtitle": "Yeomans Scale of Permanence, Permaculture Zones 0–5, and greenhouse seed/plant taxonomies",
+      "accent": "#2e6f40"
+    }
+  },
+  "stages": [
+    "stage_0_candidate",
+    "stage_1_cataloged",
+    "stage_2_mirrored",
+    "stage_3_folios_vetted",
+    "stage_4_codex_live",
+    "stage_5_parametric_modeled"
+  ],
+  "works": [
+    {
+      "slug": "moxon-mechanick-exercises",
+      "title": "Mechanick Exercises, or the Doctrine of Handy-Works",
+      "native_title": "Mechanick Exercises (Smithing, Joinery, Carpentry, Turning)",
+      "author": "Joseph Moxon",
+      "year": "1677–1703",
+      "pillar": "craft-joinery-canons",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/mechanickexercis00moxo"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "moxon-joinery-tools-plates",
+          "title": "Engraved Plates of Planes, Mortise/Tenon Layouts & Turning Lathes",
+          "capture_mode": "euclid_svg",
+          "notes": "First systematic illustrated workshop manual in English."
+        }
+      ],
+      "parametric_target": "Traditional mortise-and-tenon proportional ratios (1/3 stock rule) for phi-WORKS/maker.",
+      "cross_org_refs": ["phi-WORKS/maker", "phiarchitect/fabrica"],
+      "notes": "Codified hand-craft terminology and joinery proportions for the Royal Society era."
+    },
+    {
+      "slug": "roubo-art-du-menuisier",
+      "title": "The Art of the Joiner (382 Copperplates of Joinery, Stairs & Cabinetry)",
+      "native_title": "L'Art du Menuisier (Descriptions des Arts et Métiers)",
+      "author": "André-Jacob Roubo",
+      "year": "1769–1775",
+      "pillar": "craft-joinery-canons",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k10671625",
+        "https://archive.org/details/lartdumenuisier01roub"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "roubo-joinery-stair-geometry",
+          "title": "PILOT PLATE: Geometric Layout of Dovetails, Frame-and-Panel Doors & Helical Handrails",
+          "capture_mode": "euclid_svg",
+          "notes": "Unrivaled 18th-century graphical treatise pairing descriptive geometry with fine woodworking."
+        }
+      ],
+      "parametric_target": "Parametric FreeCAD workbench, dovetail slope, and frame-and-panel joinery generators.",
+      "cross_org_refs": ["phi-WORKS/maker", "phiarchitect/orders", "geometor/orders"],
+      "notes": "Peak synthesis of Euclidean descriptive geometry and practical woodcraft."
+    },
+    {
+      "slug": "diderot-encyclopedie-planches-trades",
+      "title": "Encyclopédie Plates: Carpentry, Joinery & Ironwork",
+      "native_title": "Recueil de Planches — Charpenterie, Menuiserie, Serrurerie",
+      "author": "Denis Diderot & Jean le Rond d'Alembert",
+      "year": "1762–1772",
+      "pillar": "craft-joinery-canons",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b8626269x"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "encyclopedie-charpenterie-trusses",
+          "title": "Timber Roof Truss Assemblies & Workshop Tool Taxonomies",
+          "capture_mode": "dark_plate",
+          "notes": "Connects the Encyclopédie's Arts & Métiers branch directly to physical workshop plates."
+        }
+      ],
+      "parametric_target": "King-post and queen-post truss geometry linked to IngeTrazo.",
+      "cross_org_refs": ["photon-platform/orders", "phi-WORKS/ingetrazo"],
+      "notes": "Visual twin of the 1751 Système figuré cataloged in photon-platform/orders."
+    },
+    {
+      "slug": "nicholson-carpenters-new-guide",
+      "title": "The Carpenter's New Guide (Geometric Roof Framing & Stair Projections)",
+      "native_title": "The Carpenter's New Guide",
+      "author": "Peter Nicholson",
+      "year": "1792",
+      "pillar": "craft-joinery-canons",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/carpentersnewgui00nich"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "nicholson-hip-rafter-bevels",
+          "title": "Orthographic Projection of Hip Rafters, Groined Vaults & Compound Backing Bevels",
+          "capture_mode": "euclid_svg",
+          "notes": "Pure straightedge-and-compass 3D carpentry unfolding onto flat timber."
+        }
+      ],
+      "parametric_target": "Exact rational compound rafter-cut and backing-bevel calculator.",
+      "cross_org_refs": ["geometor/orders", "phiarchitect/fabrica"],
+      "notes": "Masterpiece of practical descriptive geometry for timber framing."
+    },
+    {
+      "slug": "seike-japanese-joinery-kigumi",
+      "title": "The Art of Japanese Joinery (Kigumi Interlocking Timber Taxonomy)",
+      "native_title": "木組 (Kigumi) — The Art of Japanese Joinery",
+      "author": "Kiyosi Seike",
+      "year": "1977",
+      "pillar": "craft-joinery-canons",
+      "order_kind": "compositional_grammar",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["Japanese", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "kigumi-tsugite-shiguchi-taxonomy",
+          "title": "Tsugite (Splicing Joints) vs. Shiguchi (Connecting Joints) Mechanical Interlock Tree",
+          "capture_mode": "euclid_svg",
+          "notes": "Analytical classification of nail-free tension/shear/torsion timber joints."
+        }
+      ],
+      "parametric_target": "Parametric FreeCAD Kigumi joint generator (Kanawa-tsugi, Ari-tsugi) for phi-WORKS/maker.",
+      "cross_org_refs": ["phi-WORKS/maker"],
+      "notes": "Demonstrates structural order achieved purely through interlocking solid geometry."
+    },
+    {
+      "slug": "renard-preferred-numbers-iso3",
+      "title": "Renard Series of Preferred Numbers (ISO 3 Geometric Standardization)",
+      "native_title": "Séries de Renard (R5, R10, R20, R40) / ISO 3",
+      "author": "Charles Renard / ISO",
+      "year": "1877 / 1953",
+      "pillar": "standards-tolerances-fasteners",
+      "order_kind": "proportional_canon",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["French", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "renard-r5-r10-r20-ladder",
+          "title": "Logarithmic Decade Subdivision: 10^(k/5), 10^(k/10), 10^(k/20) Industrial Sizing Scale",
+          "capture_mode": "euclid_svg",
+          "notes": "Geometric progression ordering ropes, bolts, resistors, lenses, and stock dimensions."
+        }
+      ],
+      "parametric_target": "Exact Renard R5/R10/R20 series table & preferred-size snapping engine.",
+      "cross_org_refs": ["geometor/orders", "phi-WORKS/maker"],
+      "notes": "Applied equal-ratio geometric order to industrial manufacturing decades before Le Modulor."
+    },
+    {
+      "slug": "whitworth-iso-screw-threads",
+      "title": "On an Uniform System of Screw Threads (1841) & ISO 261 / 68-1 Metric Threads",
+      "native_title": "Whitworth (1841) / ISO 68-1 & ISO 261 Metric Screw Threads",
+      "author": "Sir Joseph Whitworth / ISO",
+      "year": "1841 / 1947–present",
+      "pillar": "standards-tolerances-fasteners",
+      "order_kind": "prescriptive_code",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/miscellaneouspap00whit"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "iso-60-degree-thread-profile",
+          "title": "60° Equilateral ISO Thread Profile (Pitch P, Depth H = √3/2·P, Tap & Clearance Drills)",
+          "capture_mode": "euclid_svg",
+          "notes": "Links exact equilateral triangle geometry directly to interchangeable hardware."
+        }
+      ],
+      "parametric_target": "Exact ISO M3–M24 coarse thread pitch, tap drill, clearance hole, and hex table for FreeCAD maker.",
+      "cross_org_refs": ["phi-WORKS/maker", "geometor/orders"],
+      "notes": "Interchangeable fastener standards launched modern precision manufacturing."
+    },
+    {
+      "slug": "iso-286-limits-and-fits",
+      "title": "ISO 286 System of Limits and Fits (Hole-Basis Clearance, Transition & Interference)",
+      "native_title": "ISO 286-1 / 286-2 Limits and Fits",
+      "author": "International Organization for Standardization (ISO)",
+      "year": "1962–present",
+      "pillar": "standards-tolerances-fasteners",
+      "order_kind": "prescriptive_code",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "iso-286-tolerance-zones",
+          "title": "Hole-Basis Deviation Ladder: H7/f7 Running, H7/g6 Sliding, H7/h6 Locational, H7/p6 Press",
+          "capture_mode": "euclid_svg",
+          "notes": "Encodes physical assembly clearance as an ordered alphanumeric tolerance algebra."
+        }
+      ],
+      "parametric_target": "Parametric ISO 286 hole-basis fit selector for 3D-printed and machined parts.",
+      "cross_org_refs": ["phi-WORKS/maker"],
+      "notes": "Critical bridge between ideal CAD geometry and real physical tolerances."
+    },
+    {
+      "slug": "ps20-lumber-sheet-modularity",
+      "title": "American Softwood Lumber Standard (NIST PS 20) & 4×8 Modular Sheet Goods",
+      "native_title": "NIST Voluntary Product Standard PS 20",
+      "author": "National Institute of Standards and Technology (US Public Domain)",
+      "year": "1924–present",
+      "pillar": "standards-tolerances-fasteners",
+      "order_kind": "prescriptive_code",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://www.nist.gov/standardsgov/voluntary-product-standards"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "ps20-nominal-vs-actual-sections",
+          "title": "Exact Dressed Lumber Cross-Sections (1×4 through 6×6) & 16\"/24\" O.C. Sheet Grid",
+          "capture_mode": "euclid_svg",
+          "notes": "Eliminates nominal/actual modeling errors in FreeCAD and IngeTrazo framing."
+        }
+      ],
+      "parametric_target": "Exact rational inch & millimeter dressed lumber and 4×8 sheet-goods table.",
+      "cross_org_refs": ["phi-WORKS/maker", "phi-WORKS/ingetrazo", "phiarchitect/fabrica"],
+      "notes": "Governs every stick-framed and plywood-fabricated build in North America."
+    },
+    {
+      "slug": "machinerys-handbook-1914",
+      "title": "Machinery's Handbook (1st Edition — Workshop Reference Tables & Tolerances)",
+      "native_title": "Machinery's Handbook for Machine Shop and Drafting-Room (1914)",
+      "author": "Erik Oberg & Franklin D. Jones",
+      "year": "1914",
+      "pillar": "standards-tolerances-fasteners",
+      "order_kind": "prescriptive_code",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/machineryshandbo00ober"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "machinerys-1914-gear-involute",
+          "title": "Involute Gear Tooth Proportions, Tapers & Sheet-Metal Gauge Tables",
+          "capture_mode": "euclid_svg",
+          "notes": "Classic public-domain first edition of mechanical engineering's supreme handbook."
+        }
+      ],
+      "parametric_target": "Involute gear module and Morse/standard taper ratio calculators.",
+      "cross_org_refs": ["phi-WORKS/maker", "geometor/orders"],
+      "notes": "Canonical encyclopedic order of machine-shop craft."
+    },
+    {
+      "slug": "reuleaux-kinematics-of-machinery",
+      "title": "The Kinematics of Machinery (Six Lower Pairs & Mechanism Notation)",
+      "native_title": "Theoretische Kinematik: Grundzüge einer Theorie des Maschinenwesens",
+      "author": "Franz Reuleaux",
+      "year": "1875",
+      "pillar": "kinematics-bom-manufacturing",
+      "order_kind": "formal_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["German", "English"],
+      "archive_urls": [
+        "https://archive.org/details/kinematicsofmach00reulrich"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "reuleaux-six-lower-pairs",
+          "title": "Six Kinematic Lower Pairs (Revolute, Prismatic, Screw, Cylindrical, Spherical, Planar)",
+          "capture_mode": "euclid_svg",
+          "notes": "Decomposed all machines into an exact formal alphabet of kinematic chains."
+        }
+      ],
+      "parametric_target": "Executable Reuleaux lower-pair DOF catalog and Grübler-Kutzbach mobility formula.",
+      "cross_org_refs": ["phi-WORKS/maker", "geometor/orders"],
+      "notes": "Created the symbolic grammar and classification theory of mechanical engineering."
+    },
+    {
+      "slug": "brown-507-mechanical-movements",
+      "title": "Five Hundred and Seven Mechanical Movements",
+      "native_title": "Five Hundred and Seven Mechanical Movements",
+      "author": "Henry T. Brown",
+      "year": "1868",
+      "pillar": "kinematics-bom-manufacturing",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/fivehundredseven00brow"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "brown-507-linkages-escapements",
+          "title": "PILOT PLATE: Illustrated Visual Index of Linkages, Cams, Ratchets & Escapements",
+          "capture_mode": "euclid_svg",
+          "notes": "Iconic 507-figure pattern language of physical motion conversion."
+        }
+      ],
+      "parametric_target": "Taxonomic motion-conversion index (rotary↔linear, intermittent, variable speed).",
+      "cross_org_refs": ["phi-WORKS/maker", "phiarchitect/orders"],
+      "notes": "Mechanical counterpart to Christopher Alexander's Pattern Language."
+    },
+    {
+      "slug": "iso-10303-step-bom-hierarchy",
+      "title": "ISO 10303 (STEP AP214/AP242) & Manufacturing Bill of Materials (BOM) Order",
+      "native_title": "STEP Product Data Representation & BOM Hierarchy",
+      "author": "ISO TC 184 / FreeCAD / IngeTrazo",
+      "year": "1994–present",
+      "pillar": "kinematics-bom-manufacturing",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "open_standard",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "bom-assembly-tree",
+          "title": "Assembly → Subassembly → Part → Raw Stock → Fastener BOM Rollup Tree",
+          "capture_mode": "euclid_svg",
+          "notes": "Unifies FreeCAD maker exports and IngeTrazo quantity takeoffs."
+        }
+      ],
+      "parametric_target": "Deterministic BOM & cut-list rollup schema shared between maker and ingetrazo.",
+      "cross_org_refs": ["phi-WORKS/maker", "phi-WORKS/ingetrazo", "phiarchitect/fabrica"],
+      "notes": "Connects 3D parametric CAD solids to fabrication budgets and purchasing."
+    },
+    {
+      "slug": "yeomans-keyline-scale-of-permanence",
+      "title": "Water for Every Farm & The Keyline Scale of Permanence",
+      "native_title": "The Keyline Plan (1954) / Scale of Permanence",
+      "author": "P. A. Yeomans",
+      "year": "1954 / 1958",
+      "pillar": "ecological-habitat-orders",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "yeomans-8-layer-permanence",
+          "title": "Eight-Layer Landscape Order: Climate → Landform → Water → Access → Trees → Buildings → Subdivisions → Soil",
+          "capture_mode": "euclid_svg",
+          "notes": "Landscape-scale twin of Stewart Brand's 6S Shearing Layers."
+        }
+      ],
+      "parametric_target": "8-level Keyline Scale of Permanence aligned with Brand 6S and Permaculture Zones.",
+      "cross_org_refs": ["phi-WORKS/manager", "phiarchitect/orders", "phiarchitect/holonica"],
+      "notes": "Orders site design from unchangeable macro-climate down to living soil."
+    },
+    {
+      "slug": "mollison-holmgren-permaculture-zones",
+      "title": "Permaculture One & Designers' Manual (Zones 0–5 & Seven-Layer Forest Canopy)",
+      "native_title": "Permaculture: A Designers' Manual",
+      "author": "Bill Mollison & David Holmgren",
+      "year": "1978 / 1988",
+      "pillar": "ecological-habitat-orders",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "permaculture-zones-0-to-5",
+          "title": "Concentric Energy-Visitation Zones (Zone 0 Home → Zone 5 Wilderness) & Sector Compass",
+          "capture_mode": "euclid_svg",
+          "notes": "Orders habitat placement by daily human stewardship frequency and external energy flows."
+        }
+      ],
+      "parametric_target": "Concentric Zone 0–5 stewardship model feeding phi-WORKS/manager and sunnyland.",
+      "cross_org_refs": ["phi-WORKS/manager", "phi-WORKS/sunnyland", "phiarchitect/holonica"],
+      "notes": "Spatial-energetic order uniting dwelling, gardens, orchards, and wildland."
+    },
+    {
+      "slug": "botanical-propagation-seed-taxonomy",
+      "title": "Plant Propagation Principles & Greenhouse Lineage Taxonomy",
+      "native_title": "Seed Germination, Stratification & Potting-Up Orders",
+      "author": "Hartmann & Kester / International Seed Testing Association",
+      "year": "1959–present",
+      "pillar": "ecological-habitat-orders",
+      "order_kind": "formal_grammar",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "propagation-lifecycle-dag",
+          "title": "Seed Lot → Stratification/Scarification → Flat Sowing → Prick-Out → Pot-Up → Field Plant",
+          "capture_mode": "euclid_svg",
+          "notes": "Maps botanical taxonomy (Linnaeus) directly onto phi-WORKS/propagate batch states."
+        }
+      ],
+      "parametric_target": "Propagation state-machine schema linked to Linnaeus taxonomy and phi-WORKS/propagate.",
+      "cross_org_refs": ["phi-WORKS/propagate", "photon-platform/orders"],
+      "notes": "Grounds biological taxonomy in daily greenhouse stewardship."
+    }
+  ]
+}
