@@ -1,0 +1,272 @@
+src.phi_works.orders.parametric
+===============================
+
+.. py:module:: src.phi_works.orders.parametric
+
+.. autoapi-nested-parse::
+
+   Exact engineering, tolerance, thread, lumber, kinematic, and habitat order engines.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phi_works.orders.parametric.RENARD_SERIES
+   src.phi_works.orders.parametric.ISO_METRIC_THREADS
+   src.phi_works.orders.parametric.LUMBER_DIMENSIONS
+   src.phi_works.orders.parametric.ISO_FIT_CLASSES
+   src.phi_works.orders.parametric.REULEAUX_PAIRS
+   src.phi_works.orders.parametric.HABITAT_SCALE_OF_PERMANENCE
+   src.phi_works.orders.parametric.PERMACULTURE_ZONES
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phi_works.orders.parametric.ISOMetricThreadSpec
+   src.phi_works.orders.parametric.LumberSpec
+   src.phi_works.orders.parametric.ISOFitClassSpec
+   src.phi_works.orders.parametric.ReuleauxPairSpec
+   src.phi_works.orders.parametric.HabitatLayerSpec
+   src.phi_works.orders.parametric.PermacultureZoneSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phi_works.orders.parametric.inches_to_mm
+   src.phi_works.orders.parametric.nearest_preferred
+   src.phi_works.orders.parametric.render_fabrication_orders_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: ISOMetricThreadSpec
+
+   ISO 261 / ISO 68-1 metric coarse screw thread specification in exact rational mm.
+
+
+   .. py:attribute:: designation
+      :type:  str
+
+
+   .. py:attribute:: major_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: pitch_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: tap_drill_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: close_clearance_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: medium_clearance_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: hex_flats_mm
+      :type:  fractions.Fraction
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize metric thread descriptor to JSON-compatible dictionary.
+
+      :returns: Dictionary with exact rational strings and decimal millimeter readouts.
+
+
+
+.. py:class:: LumberSpec
+
+   NIST PS 20 American Softwood Lumber nominal vs. exact actual dressed section.
+
+
+   .. py:attribute:: nominal
+      :type:  str
+
+
+   .. py:attribute:: actual_thickness_in
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: actual_width_in
+      :type:  fractions.Fraction
+
+
+   .. py:property:: actual_thickness_mm
+      :type: fractions.Fraction
+
+
+      Exact dressed thickness in millimeters.
+
+
+   .. py:property:: actual_width_mm
+      :type: fractions.Fraction
+
+
+      Exact dressed width in millimeters.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize lumber dimensions in both exact inches and millimeters.
+
+      :returns: Dictionary containing nominal name, exact fractional inches, and mm values.
+
+
+
+.. py:class:: ISOFitClassSpec
+
+   ISO 286 hole-basis preferred engineering fit class.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: category
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: application
+      :type:  str
+
+
+.. py:class:: ReuleauxPairSpec
+
+   One of Franz Reuleaux's six lower kinematic pairs (1875).
+
+
+   .. py:attribute:: symbol
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: dof
+      :type:  int
+
+
+   .. py:attribute:: motion_description
+      :type:  str
+
+
+   .. py:attribute:: workshop_example
+      :type:  str
+
+
+.. py:class:: HabitatLayerSpec
+
+   One level of P. A. Yeomans's Keyline Scale of Permanence (1954).
+
+
+   .. py:attribute:: rank
+      :type:  int
+
+
+   .. py:attribute:: layer
+      :type:  str
+
+
+   .. py:attribute:: timescale
+      :type:  str
+
+
+   .. py:attribute:: brand_6s_analog
+      :type:  str
+
+
+   .. py:attribute:: stewardship_rule
+      :type:  str
+
+
+.. py:class:: PermacultureZoneSpec
+
+   One concentric stewardship zone (Zone 0–5) from Mollison & Holmgren.
+
+
+   .. py:attribute:: zone
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: visit_frequency
+      :type:  str
+
+
+   .. py:attribute:: elements
+      :type:  str
+
+
+.. py:data:: RENARD_SERIES
+   :type:  dict[str, tuple[fractions.Fraction, ...]]
+
+.. py:data:: ISO_METRIC_THREADS
+   :type:  dict[str, ISOMetricThreadSpec]
+
+.. py:data:: LUMBER_DIMENSIONS
+   :type:  dict[str, LumberSpec]
+
+.. py:data:: ISO_FIT_CLASSES
+   :type:  tuple[ISOFitClassSpec, ...]
+
+.. py:data:: REULEAUX_PAIRS
+   :type:  tuple[ReuleauxPairSpec, ...]
+
+.. py:data:: HABITAT_SCALE_OF_PERMANENCE
+   :type:  tuple[HabitatLayerSpec, ...]
+
+.. py:data:: PERMACULTURE_ZONES
+   :type:  tuple[PermacultureZoneSpec, ...]
+
+.. py:function:: inches_to_mm(inches: fractions.Fraction) -> fractions.Fraction
+
+   Convert an exact fractional inch measure to exact millimeters (``1 in = 25.4 mm``).
+
+   :param inches: Length in inches as an exact :class:`fractions.Fraction`.
+
+   :returns: Exact length in millimeters.
+
+
+.. py:function:: nearest_preferred(value: float, series: str = 'R10') -> float
+
+   Snap a positive dimension to the nearest ISO 3 Renard preferred number across decades.
+
+   :param value: Positive target measurement (e.g. ``17.3``).
+   :param series: Renard series key (``"R5"``, ``"R10"``, or ``"R20"``).
+
+   :returns: Nearest preferred value scaled to the matching decade.
+
+   :raises ValueError: If ``value <= 0`` or ``series`` is unknown.
+
+
+.. py:function:: render_fabrication_orders_svg() -> str
+
+   Render a standalone theme-safe SVG of Renard series, lumber sections, and Habitat zones.
+
+   :returns: XML-valid SVG document string.
+
+

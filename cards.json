@@ -1,0 +1,279 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "phi-WORKS",
+    "org_name": "PHI-WORKS",
+    "repo": "orders",
+    "repo_name": "orders",
+    "title": "Fabrication & Habitat Orders",
+    "base_url": "https://phi-WORKS.github.io/orders",
+    "github_url": "https://github.com/phi-WORKS/orders",
+    "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://phi-WORKS.github.io/orders/about/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Every physical thing we make — a timber joint, a bolt clearance hole, a camper cabinet, a greenhouse bench, or a watershed swale — succeeds when ideal geometry meets real tolerances and living timescales:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "About"
+    },
+    "canon/index": {
+      "id": "canon/index",
+      "docname": "canon/index",
+      "type": "article",
+      "title": "Fabrication & Habitat Seed Canon",
+      "url": "https://phi-WORKS.github.io/orders/canon/",
+      "kicker": "phi-WORKS • orders",
+      "description": "The authoritative catalog lives in resources/shelf.json and is queryable via phi-works-orders shelf --json.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Fabrication & Habitat Seed Canon"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://phi-WORKS.github.io/orders/changelog.html",
+      "kicker": "phi-WORKS • orders",
+      "description": "Initialize phi_WORKS.orders (code archetype): Classic fabrication, joinery, dimensional tolerance, kinematic, and ecological habitat orders with exact parametric engineering tables..",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://phi-WORKS.github.io/orders/connect.html",
+      "kicker": "phi-WORKS • orders",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://phi-WORKS.github.io/orders/demos/demo.html",
+      "kicker": "phi-WORKS • orders",
+      "description_source": "empty",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://phi-WORKS.github.io/orders/demos/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://phi-WORKS.github.io/orders/glossary.html",
+      "kicker": "phi-WORKS • orders",
+      "description": "Standardized alphanumeric tolerance system (e.g. H7/g6 sliding fit, H7/p6 press fit) governing physical clearance and interference between mating parts.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Fabrication & Habitat Orders",
+      "url": "https://phi-WORKS.github.io/orders/",
+      "kicker": "phi-WORKS • orders",
+      "description": "phi-WORKS/orders anchors physical making and land stewardship in classic prescriptive orders — from Joseph Moxon, André-Jacob Roubo’s 382 joinery plates, Peter Nicholson, and Japanese Kigumi through Charles Renard’s ISO 3 Preferred…",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
+      "image_alt": "Fabrication and Habitat Orders: Renard R10, Dressed Lumber, and Permaculture Zones"
+    },
+    "log/26.337-000000/index": {
+      "id": "log/26.337-000000/index",
+      "docname": "log/26.337-000000/index",
+      "type": "log",
+      "title": "Initialize orders (code)",
+      "url": "https://phi-WORKS.github.io/orders/log/26.337-000000/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Initialized phi_WORKS.orders (code archetype) via clerk init: Classic fabrication, joinery, dimensional tolerance, kinematic, and ecological habitat orders with exact parametric engineering tables..",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Initialize orders (code)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.337-000000",
+        "tags": [
+          "init",
+          "code"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://phi-WORKS.github.io/orders/log/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Chronological development and research log for phi_WORKS.orders.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/phi_works/orders/__main__/index": {
+      "id": "modules/api/src/phi_works/orders/__main__/index",
+      "docname": "modules/api/src/phi_works/orders/__main__/index",
+      "type": "article",
+      "title": "src.phi_works.orders.__main__",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/__main__/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Module execution entrypoint for python -m phi_works.orders.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders.__main__"
+    },
+    "modules/api/src/phi_works/orders/app/index": {
+      "id": "modules/api/src/phi_works/orders/app/index",
+      "docname": "modules/api/src/phi_works/orders/app/index",
+      "type": "article",
+      "title": "src.phi_works.orders.app",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/app/",
+      "kicker": "phi-WORKS • orders",
+      "description": "CLI entrypoint for querying phi-WORKS/orders craft, tolerance, kinematic, and habitat specs.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders.app"
+    },
+    "modules/api/src/phi_works/orders/catalog/index": {
+      "id": "modules/api/src/phi_works/orders/catalog/index",
+      "docname": "modules/api/src/phi_works/orders/catalog/index",
+      "type": "article",
+      "title": "src.phi_works.orders.catalog",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/catalog/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Typed shelf catalog models and JSON loader for fabrication and habitat orders.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders.catalog"
+    },
+    "modules/api/src/phi_works/orders/harvester/index": {
+      "id": "modules/api/src/phi_works/orders/harvester/index",
+      "docname": "modules/api/src/phi_works/orders/harvester/index",
+      "type": "article",
+      "title": "src.phi_works.orders.harvester",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/harvester/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Rights-aware archival harvester and SHA-256 provenance ledger for phi-WORKS Orders.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders.harvester"
+    },
+    "modules/api/src/phi_works/orders/index": {
+      "id": "modules/api/src/phi_works/orders/index",
+      "docname": "modules/api/src/phi_works/orders/index",
+      "type": "article",
+      "title": "src.phi_works.orders",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Classic fabrication, joinery, tolerance, kinematic, and ecological habitat orders.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders"
+    },
+    "modules/api/src/phi_works/orders/parametric/index": {
+      "id": "modules/api/src/phi_works/orders/parametric/index",
+      "docname": "modules/api/src/phi_works/orders/parametric/index",
+      "type": "article",
+      "title": "src.phi_works.orders.parametric",
+      "url": "https://phi-WORKS.github.io/orders/modules/api/src/phi_works/orders/parametric/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Exact engineering, tolerance, thread, lumber, kinematic, and habitat order engines.",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "src.phi_works.orders.parametric"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://phi-WORKS.github.io/orders/modules/",
+      "kicker": "phi-WORKS • orders",
+      "description": "API summary for phi_WORKS.orders:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "process/index": {
+      "id": "process/index",
+      "docname": "process/index",
+      "type": "article",
+      "title": "Gathering, Plate Capture & Parametric Process",
+      "url": "https://phi-WORKS.github.io/orders/process/",
+      "kicker": "phi-WORKS • orders",
+      "description": "phi-WORKS/orders runs the exact 6-stage Orders Protocol v1.0 shared across all five phi ARCHITECT organizations:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Gathering, Plate Capture & Parametric Process"
+    },
+    "studies/index": {
+      "id": "studies/index",
+      "docname": "studies/index",
+      "type": "article",
+      "title": "Engineering, Tolerance & Habitat Studies",
+      "url": "https://phi-WORKS.github.io/orders/studies/",
+      "kicker": "phi-WORKS • orders",
+      "description": "phi_works.orders.ISO_METRIC_THREADS provides exact millimeter dimensions consumable directly by FreeCAD scripts in phi-WORKS/maker:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
+      "image_alt": "Fabrication and Habitat Orders SVG Plate"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://phi-WORKS.github.io/orders/todos/",
+      "kicker": "phi-WORKS • orders",
+      "description_source": "empty",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://phi-WORKS.github.io/orders/usage/",
+      "kicker": "phi-WORKS • orders",
+      "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {}
+}
