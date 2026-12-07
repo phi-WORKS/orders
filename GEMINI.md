@@ -18,7 +18,13 @@ Classic fabrication, joinery, dimensional tolerance, screw-thread, kinematic, an
 - `resources/shelf.json` — Master shelf of 16 craft, engineering standard, kinematic, and habitat works across 4 pillars (`craft-joinery-canons`, `standards-tolerances-fasteners`, `kinematics-bom-manufacturing`, `ecological-habitat-orders`), tracking 16 targeted plates/charts.
 - `src/phi_works/orders/catalog.py` & `harvester.py` — Shared Orders Protocol v1.0 typed catalog loader and SHA-256 rights-aware archival harvester.
 - `src/phi_works/orders/parametric.py` — Exact-rational (`fractions.Fraction`) **ISO 3 Renard Preferred Numbers** (`R5`, `R10`, `R20`), **ISO Metric Coarse Threads** (`M3`–`M20`), **NIST PS 20 Dressed Lumber** (exact inches & mm), **ISO 286 Hole-Basis Fits**, **Reuleaux 6 Lower Kinematic Pairs**, **Yeomans Scale of Permanence**, **Permaculture Zones 0–5**, and standalone SVG plate generator.
-- `docsrc/` — Sphinx Foundation portal documenting the Orders Protocol, seed canon, and fabrication/habitat reference studies.
+- `docsrc/` — Sphinx Foundation portal documenting the 16-work fabrication & habitat canon (`docsrc/canon/`), reference studies (`docsrc/studies/`), usage, and demos.
+
+### Six-Stage Orders Protocol v1.0 (Internal Workflow)
+
+1. **Shelf & Mirror (`resources/shelf.json`, `harvester.py`)**: Catalog treatises & ISO/NIST standards and mirror PD/open sources into git-ignored `resources/mirror/<slug>/` with SHA-256 checksums in `resources/provenance.json`.
+2. **Folio Capture & Codex (`publish folio-ingest`, `publish folio`, `publish assemble`)**: Render 300-DPI `<NNNN>.png` scans, inspect via vision (never PDF OCR), calibrate geometric diagrams as `.euclid-graphic` SVGs and plates as `dark-plate` rasters.
+3. **Exact Parametric Tables (`src/phi_works/orders/parametric.py`)**: Keep inch-to-mm exact (`1 in = 127/5 mm`) and emit JSON/SVG tables consumable by `phi-WORKS/maker` and `ingetrazo`.
 
 ---
 
