@@ -1,4 +1,11 @@
 :order: 1
+:nav_title: CLI & SVG Demo
+:breadcrumb_title: CLI & SVG Demo
+:kicker: Executable Python Demo
+:excerpt: Runs the phi-WORKS/orders shelf summary, parametric model engine, and SVG plate exporter end to end.
+:description: Runs the phi-WORKS/orders shelf summary, parametric model engine, and SVG plate exporter end to end.
+:featured_image: /_static/images/fabrication_habitat_orders.svg
+:card_image: /_static/images/fabrication_habitat_orders.svg
 
 ====
 Demo

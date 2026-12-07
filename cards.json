@@ -8,7 +8,7 @@
     "title": "Fabrication & Habitat Orders",
     "base_url": "https://phi-WORKS.github.io/orders",
     "github_url": "https://github.com/phi-WORKS/orders",
-    "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png"
+    "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg"
   },
   "cards": {
     "about/index": {
@@ -20,20 +20,448 @@
       "kicker": "phi-WORKS • orders",
       "description": "Every physical thing we make — a timber joint, a bolt clearance hole, a camper cabinet, a greenhouse bench, or a watershed swale — succeeds when ideal geometry meets real tolerances and living timescales:",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "About"
+    },
+    "canon/craft-joinery-canons/diderot-encyclopedie-planches-trades": {
+      "id": "canon/craft-joinery-canons/diderot-encyclopedie-planches-trades",
+      "docname": "canon/craft-joinery-canons/diderot-encyclopedie-planches-trades",
+      "type": "article",
+      "title": "Encyclopédie Plates: Carpentry, Joinery & Ironwork",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/diderot-encyclopedie-planches-trades.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Denis Diderot & Jean le Rond d’Alembert · 1762–1772 · Drawing Treatise",
+      "description": "Visual twin of the 1751 Système figuré cataloged in photon-platform/orders.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_diderot-encyclopedie-planches-trades.svg",
+      "image_alt": "Encyclopédie Plates: Carpentry, Joinery & Ironwork",
+      "facets": {
+        "author": "Denis Diderot & Jean le Rond d’Alembert",
+        "year": "1762–1772",
+        "year_sort": 1762,
+        "year_display": "1762–1772",
+        "languages": [
+          "French"
+        ]
+      }
+    },
+    "canon/craft-joinery-canons/index": {
+      "id": "canon/craft-joinery-canons/index",
+      "docname": "canon/craft-joinery-canons/index",
+      "type": "article",
+      "title": "Craft, Timber Framing & Joinery Treatises",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Pillar 1 · 5 Works",
+      "description": "Historical workshop manuals, geometric joinery plates, and interlocking woodcraft canons — 5 canonical entries (Moxon, Roubo, d’Alembert, Nicholson, Seike).",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/pillar_craft-joinery-canons.svg",
+      "image_alt": "Craft, Timber Framing & Joinery Treatises"
+    },
+    "canon/craft-joinery-canons/moxon-mechanick-exercises": {
+      "id": "canon/craft-joinery-canons/moxon-mechanick-exercises",
+      "docname": "canon/craft-joinery-canons/moxon-mechanick-exercises",
+      "type": "article",
+      "title": "Mechanick Exercises, or the Doctrine of Handy-Works",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/moxon-mechanick-exercises.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Joseph Moxon · 1677–1703 · Drawing Treatise",
+      "description": "Codified hand-craft terminology and joinery proportions for the Royal Society era.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_moxon-mechanick-exercises.svg",
+      "image_alt": "Mechanick Exercises, or the Doctrine of Handy-Works",
+      "facets": {
+        "author": "Joseph Moxon",
+        "year": "1677–1703",
+        "year_sort": 1677,
+        "year_display": "1677–1703",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/craft-joinery-canons/nicholson-carpenters-new-guide": {
+      "id": "canon/craft-joinery-canons/nicholson-carpenters-new-guide",
+      "docname": "canon/craft-joinery-canons/nicholson-carpenters-new-guide",
+      "type": "article",
+      "title": "The Carpenter’s New Guide (Geometric Roof Framing & Stair Projections)",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/nicholson-carpenters-new-guide.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Peter Nicholson · 1792 · Drawing Treatise",
+      "description": "Masterpiece of practical descriptive geometry for timber framing.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_nicholson-carpenters-new-guide.svg",
+      "image_alt": "The Carpenter’s New Guide (Geometric Roof Framing & Stair Projections)",
+      "facets": {
+        "author": "Peter Nicholson",
+        "year": "1792",
+        "year_sort": 1792,
+        "year_display": "1792",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/craft-joinery-canons/roubo-art-du-menuisier": {
+      "id": "canon/craft-joinery-canons/roubo-art-du-menuisier",
+      "docname": "canon/craft-joinery-canons/roubo-art-du-menuisier",
+      "type": "article",
+      "title": "The Art of the Joiner (382 Copperplates of Joinery, Stairs & Cabinetry)",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/roubo-art-du-menuisier.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "André-Jacob Roubo · 1769–1775 · Drawing Treatise",
+      "description": "Peak synthesis of Euclidean descriptive geometry and practical woodcraft.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_roubo-art-du-menuisier.svg",
+      "image_alt": "The Art of the Joiner (382 Copperplates of Joinery, Stairs & Cabinetry)",
+      "facets": {
+        "author": "André-Jacob Roubo",
+        "year": "1769–1775",
+        "year_sort": 1769,
+        "year_display": "1769–1775",
+        "languages": [
+          "French"
+        ]
+      }
+    },
+    "canon/craft-joinery-canons/seike-japanese-joinery-kigumi": {
+      "id": "canon/craft-joinery-canons/seike-japanese-joinery-kigumi",
+      "docname": "canon/craft-joinery-canons/seike-japanese-joinery-kigumi",
+      "type": "article",
+      "title": "The Art of Japanese Joinery (Kigumi Interlocking Timber Taxonomy)",
+      "url": "https://phi-WORKS.github.io/orders/canon/craft-joinery-canons/seike-japanese-joinery-kigumi.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Kiyosi Seike · 1977 · Compositional Grammar",
+      "description": "Demonstrates structural order achieved purely through interlocking solid geometry.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_seike-japanese-joinery-kigumi.svg",
+      "image_alt": "The Art of Japanese Joinery (Kigumi Interlocking Timber Taxonomy)",
+      "facets": {
+        "author": "Kiyosi Seike",
+        "year": "1977",
+        "year_sort": 1977,
+        "year_display": "1977",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/ecological-habitat-orders/botanical-propagation-seed-taxonomy": {
+      "id": "canon/ecological-habitat-orders/botanical-propagation-seed-taxonomy",
+      "docname": "canon/ecological-habitat-orders/botanical-propagation-seed-taxonomy",
+      "type": "article",
+      "title": "Plant Propagation Principles & Greenhouse Lineage Taxonomy",
+      "url": "https://phi-WORKS.github.io/orders/canon/ecological-habitat-orders/botanical-propagation-seed-taxonomy.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Hartmann & Kester / International Seed Testing Association · 1959–present · Formal Grammar",
+      "description": "Grounds biological taxonomy in daily greenhouse stewardship.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_botanical-propagation-seed-taxonomy.svg",
+      "image_alt": "Plant Propagation Principles & Greenhouse Lineage Taxonomy",
+      "facets": {
+        "author": "Hartmann & Kester / International Seed Testing Association",
+        "year": "1959–present",
+        "year_sort": 1959,
+        "year_display": "1959–present",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/ecological-habitat-orders/index": {
+      "id": "canon/ecological-habitat-orders/index",
+      "docname": "canon/ecological-habitat-orders/index",
+      "type": "article",
+      "title": "Landform, Permaculture & Propagation Orders",
+      "url": "https://phi-WORKS.github.io/orders/canon/ecological-habitat-orders/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Pillar 4 · 3 Works",
+      "description": "Yeomans Scale of Permanence, Permaculture Zones 0–5, and greenhouse seed/plant taxonomies — 3 canonical entries (Yeomans, Holmgren, Association).",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/pillar_ecological-habitat-orders.svg",
+      "image_alt": "Landform, Permaculture & Propagation Orders"
+    },
+    "canon/ecological-habitat-orders/mollison-holmgren-permaculture-zones": {
+      "id": "canon/ecological-habitat-orders/mollison-holmgren-permaculture-zones",
+      "docname": "canon/ecological-habitat-orders/mollison-holmgren-permaculture-zones",
+      "type": "article",
+      "title": "Permaculture One & Designers’ Manual (Zones 0–5 & Seven-Layer Forest Canopy)",
+      "url": "https://phi-WORKS.github.io/orders/canon/ecological-habitat-orders/mollison-holmgren-permaculture-zones.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Bill Mollison & David Holmgren · 1978 / 1988 · Systems Hierarchy",
+      "description": "Spatial-energetic order uniting dwelling, gardens, orchards, and wildland.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_mollison-holmgren-permaculture-zones.svg",
+      "image_alt": "Permaculture One & Designers’ Manual (Zones 0–5 & Seven-Layer Forest Canopy)",
+      "facets": {
+        "author": "Bill Mollison & David Holmgren",
+        "year": "1978 / 1988",
+        "year_sort": 1978,
+        "year_display": "1978 / 1988",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/ecological-habitat-orders/yeomans-keyline-scale-of-permanence": {
+      "id": "canon/ecological-habitat-orders/yeomans-keyline-scale-of-permanence",
+      "docname": "canon/ecological-habitat-orders/yeomans-keyline-scale-of-permanence",
+      "type": "article",
+      "title": "Water for Every Farm & The Keyline Scale of Permanence",
+      "url": "https://phi-WORKS.github.io/orders/canon/ecological-habitat-orders/yeomans-keyline-scale-of-permanence.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "P. A. Yeomans · 1954 / 1958 · Systems Hierarchy",
+      "description": "Orders site design from unchangeable macro-climate down to living soil.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_yeomans-keyline-scale-of-permanence.svg",
+      "image_alt": "Water for Every Farm & The Keyline Scale of Permanence",
+      "facets": {
+        "author": "P. A. Yeomans",
+        "year": "1954 / 1958",
+        "year_sort": 1954,
+        "year_display": "1954 / 1958",
+        "languages": [
+          "English"
+        ]
+      }
     },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Fabrication & Habitat Seed Canon",
+      "title": "Fabrication & Habitat Orders Canon",
       "url": "https://phi-WORKS.github.io/orders/canon/",
       "kicker": "phi-WORKS • orders",
-      "description": "The authoritative catalog lives in resources/shelf.json and is queryable via phi-works-orders shelf --json.",
-      "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
-      "image_alt": "Fabrication & Habitat Seed Canon"
+      "hero_kicker": "4 Pillars · 16 Canonical Works",
+      "description": "16 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/pillar_craft-joinery-canons.svg",
+      "image_alt": "Fabrication & Habitat Orders Canon"
+    },
+    "canon/kinematics-bom-manufacturing/brown-507-mechanical-movements": {
+      "id": "canon/kinematics-bom-manufacturing/brown-507-mechanical-movements",
+      "docname": "canon/kinematics-bom-manufacturing/brown-507-mechanical-movements",
+      "type": "article",
+      "title": "Five Hundred and Seven Mechanical Movements",
+      "url": "https://phi-WORKS.github.io/orders/canon/kinematics-bom-manufacturing/brown-507-mechanical-movements.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Henry T. Brown · 1868 · Drawing Treatise",
+      "description": "Mechanical counterpart to Christopher Alexander’s Pattern Language.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_brown-507-mechanical-movements.svg",
+      "image_alt": "Five Hundred and Seven Mechanical Movements",
+      "facets": {
+        "author": "Henry T. Brown",
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/kinematics-bom-manufacturing/index": {
+      "id": "canon/kinematics-bom-manufacturing/index",
+      "docname": "canon/kinematics-bom-manufacturing/index",
+      "type": "article",
+      "title": "Kinematics, Mechanisms & Assembly Hierarchies",
+      "url": "https://phi-WORKS.github.io/orders/canon/kinematics-bom-manufacturing/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Pillar 3 · 3 Works",
+      "description": "Reuleaux lower pairs, illustrated mechanism catalogs, STEP geometry, and BOM structures — 3 canonical entries (Reuleaux, Brown, IngeTrazo).",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/pillar_kinematics-bom-manufacturing.svg",
+      "image_alt": "Kinematics, Mechanisms & Assembly Hierarchies"
+    },
+    "canon/kinematics-bom-manufacturing/iso-10303-step-bom-hierarchy": {
+      "id": "canon/kinematics-bom-manufacturing/iso-10303-step-bom-hierarchy",
+      "docname": "canon/kinematics-bom-manufacturing/iso-10303-step-bom-hierarchy",
+      "type": "article",
+      "title": "ISO 10303 (STEP AP214/AP242) & Manufacturing Bill of Materials (BOM) Order",
+      "url": "https://phi-WORKS.github.io/orders/canon/kinematics-bom-manufacturing/iso-10303-step-bom-hierarchy.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "ISO TC 184 / FreeCAD / IngeTrazo · 1994–present · Systems Hierarchy",
+      "description": "Connects 3D parametric CAD solids to fabrication budgets and purchasing.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_iso-10303-step-bom-hierarchy.svg",
+      "image_alt": "ISO 10303 (STEP AP214/AP242) & Manufacturing Bill of Materials (BOM) Order",
+      "facets": {
+        "author": "ISO TC 184 / FreeCAD / IngeTrazo",
+        "year": "1994–present",
+        "year_sort": 1994,
+        "year_display": "1994–present",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/kinematics-bom-manufacturing/reuleaux-kinematics-of-machinery": {
+      "id": "canon/kinematics-bom-manufacturing/reuleaux-kinematics-of-machinery",
+      "docname": "canon/kinematics-bom-manufacturing/reuleaux-kinematics-of-machinery",
+      "type": "article",
+      "title": "The Kinematics of Machinery (Six Lower Pairs & Mechanism Notation)",
+      "url": "https://phi-WORKS.github.io/orders/canon/kinematics-bom-manufacturing/reuleaux-kinematics-of-machinery.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Franz Reuleaux · 1875 · Formal Grammar",
+      "description": "Created the symbolic grammar and classification theory of mechanical engineering.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_reuleaux-kinematics-of-machinery.svg",
+      "image_alt": "The Kinematics of Machinery (Six Lower Pairs & Mechanism Notation)",
+      "facets": {
+        "author": "Franz Reuleaux",
+        "year": "1875",
+        "year_sort": 1875,
+        "year_display": "1875",
+        "languages": [
+          "German",
+          "English"
+        ]
+      }
+    },
+    "canon/standards-tolerances-fasteners/index": {
+      "id": "canon/standards-tolerances-fasteners/index",
+      "docname": "canon/standards-tolerances-fasteners/index",
+      "type": "article",
+      "title": "Preferred Numbers, Threads, Fits & Stock Orders",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Pillar 2 · 5 Works",
+      "description": "Renard R-series, Whitworth & ISO metric threads, ISO 286 limits/fits, and dressed lumber tables — 5 canonical entries (ISO, ISO, (ISO), Domain), Jones).",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/pillar_standards-tolerances-fasteners.svg",
+      "image_alt": "Preferred Numbers, Threads, Fits & Stock Orders"
+    },
+    "canon/standards-tolerances-fasteners/iso-286-limits-and-fits": {
+      "id": "canon/standards-tolerances-fasteners/iso-286-limits-and-fits",
+      "docname": "canon/standards-tolerances-fasteners/iso-286-limits-and-fits",
+      "type": "article",
+      "title": "ISO 286 System of Limits and Fits (Hole-Basis Clearance, Transition & Interference)",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/iso-286-limits-and-fits.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "International Organization for Standardization (ISO) · 1962–present · Prescriptive Code",
+      "description": "Critical bridge between ideal CAD geometry and real physical tolerances.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_iso-286-limits-and-fits.svg",
+      "image_alt": "ISO 286 System of Limits and Fits (Hole-Basis Clearance, Transition & Interference)",
+      "facets": {
+        "author": "International Organization for Standardization (ISO)",
+        "year": "1962–present",
+        "year_sort": 1962,
+        "year_display": "1962–present",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/standards-tolerances-fasteners/machinerys-handbook-1914": {
+      "id": "canon/standards-tolerances-fasteners/machinerys-handbook-1914",
+      "docname": "canon/standards-tolerances-fasteners/machinerys-handbook-1914",
+      "type": "article",
+      "title": "Machinery’s Handbook (1st Edition — Workshop Reference Tables & Tolerances)",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/machinerys-handbook-1914.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Erik Oberg & Franklin D. Jones · 1914 · Prescriptive Code",
+      "description": "Canonical encyclopedic order of machine-shop craft.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_machinerys-handbook-1914.svg",
+      "image_alt": "Machinery’s Handbook (1st Edition — Workshop Reference Tables & Tolerances)",
+      "facets": {
+        "author": "Erik Oberg & Franklin D. Jones",
+        "year": "1914",
+        "year_sort": 1914,
+        "year_display": "1914",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/standards-tolerances-fasteners/ps20-lumber-sheet-modularity": {
+      "id": "canon/standards-tolerances-fasteners/ps20-lumber-sheet-modularity",
+      "docname": "canon/standards-tolerances-fasteners/ps20-lumber-sheet-modularity",
+      "type": "article",
+      "title": "American Softwood Lumber Standard (NIST PS 20) & 4×8 Modular Sheet Goods",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/ps20-lumber-sheet-modularity.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "National Institute of Standards and Technology (US Public Domain) · 1924–present · Prescriptive Code",
+      "description": "Governs every stick-framed and plywood-fabricated build in North America.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_ps20-lumber-sheet-modularity.svg",
+      "image_alt": "American Softwood Lumber Standard (NIST PS 20) & 4×8 Modular Sheet Goods",
+      "facets": {
+        "author": "National Institute of Standards and Technology (US Public Domain)",
+        "year": "1924–present",
+        "year_sort": 1924,
+        "year_display": "1924–present",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/standards-tolerances-fasteners/renard-preferred-numbers-iso3": {
+      "id": "canon/standards-tolerances-fasteners/renard-preferred-numbers-iso3",
+      "docname": "canon/standards-tolerances-fasteners/renard-preferred-numbers-iso3",
+      "type": "article",
+      "title": "Renard Series of Preferred Numbers (ISO 3 Geometric Standardization)",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/renard-preferred-numbers-iso3.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Charles Renard / ISO · 1877 / 1953 · Proportional Canon",
+      "description": "Applied equal-ratio geometric order to industrial manufacturing decades before Le Modulor.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_renard-preferred-numbers-iso3.svg",
+      "image_alt": "Renard Series of Preferred Numbers (ISO 3 Geometric Standardization)",
+      "facets": {
+        "author": "Charles Renard / ISO",
+        "year": "1877 / 1953",
+        "year_sort": 1877,
+        "year_display": "1877 / 1953",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/standards-tolerances-fasteners/whitworth-iso-screw-threads": {
+      "id": "canon/standards-tolerances-fasteners/whitworth-iso-screw-threads",
+      "docname": "canon/standards-tolerances-fasteners/whitworth-iso-screw-threads",
+      "type": "article",
+      "title": "On an Uniform System of Screw Threads (1841) & ISO 261 / 68-1 Metric Threads",
+      "url": "https://phi-WORKS.github.io/orders/canon/standards-tolerances-fasteners/whitworth-iso-screw-threads.html",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Sir Joseph Whitworth / ISO · 1841 / 1947–present · Prescriptive Code",
+      "description": "Interchangeable fastener standards launched modern precision manufacturing.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/work_whitworth-iso-screw-threads.svg",
+      "image_alt": "On an Uniform System of Screw Threads (1841) & ISO 261 / 68-1 Metric Threads",
+      "facets": {
+        "author": "Sir Joseph Whitworth / ISO",
+        "year": "1841 / 1947–present",
+        "year_sort": 1841,
+        "year_display": "1841 / 1947–present",
+        "languages": [
+          "English"
+        ]
+      }
     },
     "changelog": {
       "id": "changelog",
@@ -44,7 +472,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Initialize phi_WORKS.orders (code archetype): Classic fabrication, joinery, dimensional tolerance, kinematic, and ecological habitat orders with exact parametric engineering tables..",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "changelog"
     },
     "connect": {
@@ -56,7 +484,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Join the discussion, report issues, or contribute via GitHub:",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "demos/demo": {
@@ -66,8 +494,11 @@
       "title": "Demo",
       "url": "https://phi-WORKS.github.io/orders/demos/demo.html",
       "kicker": "phi-WORKS • orders",
-      "description_source": "empty",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "hero_kicker": "Executable Python Demo",
+      "description": "Runs the phi-WORKS/orders shelf summary, parametric model engine, and SVG plate exporter end to end.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -79,7 +510,8 @@
       "kicker": "phi-WORKS • orders",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
       "image_alt": "Demos"
     },
     "glossary": {
@@ -91,7 +523,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Standardized alphanumeric tolerance system (e.g. H7/g6 sliding fit, H7/p6 press fit) governing physical clearance and interference between mating parts.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Glossary"
     },
     "index": {
@@ -103,9 +535,9 @@
       "kicker": "phi-WORKS • orders",
       "description": "phi-WORKS/orders anchors physical making and land stewardship in classic prescriptive orders — from Joseph Moxon, André-Jacob Roubo’s 382 joinery plates, Peter Nicholson, and Japanese Kigumi through Charles Renard’s ISO 3 Preferred…",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
-      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
-      "image_alt": "Fabrication and Habitat Orders: Renard R10, Dressed Lumber, and Permaculture Zones"
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image_alt": "Fabrication and Habitat Orders Medallion"
     },
     "log/26.337-000000/index": {
       "id": "log/26.337-000000/index",
@@ -114,9 +546,10 @@
       "title": "Initialize orders (code)",
       "url": "https://phi-WORKS.github.io/orders/log/26.337-000000/",
       "kicker": "phi-WORKS • orders",
-      "description": "Initialized phi_WORKS.orders (code archetype) via clerk init: Classic fabrication, joinery, dimensional tolerance, kinematic, and ecological habitat orders with exact parametric engineering tables..",
-      "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "description": "Initialized the orders repository, structured shelf catalog, parametric models, and Sphinx documentation pipeline.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Initialize orders (code)",
       "facets": {
         "author": "phiarchitect",
@@ -139,7 +572,8 @@
       "kicker": "phi-WORKS • orders",
       "description": "Chronological development and research log for phi_WORKS.orders.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Log"
     },
     "modules/api/src/phi_works/orders/__main__/index": {
@@ -151,7 +585,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Module execution entrypoint for python -m phi_works.orders.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders.__main__"
     },
     "modules/api/src/phi_works/orders/app/index": {
@@ -163,7 +597,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "CLI entrypoint for querying phi-WORKS/orders craft, tolerance, kinematic, and habitat specs.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders.app"
     },
     "modules/api/src/phi_works/orders/catalog/index": {
@@ -175,7 +609,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Typed shelf catalog models and JSON loader for fabrication and habitat orders.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders.catalog"
     },
     "modules/api/src/phi_works/orders/harvester/index": {
@@ -187,7 +621,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Rights-aware archival harvester and SHA-256 provenance ledger for phi-WORKS Orders.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders.harvester"
     },
     "modules/api/src/phi_works/orders/index": {
@@ -199,7 +633,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Classic fabrication, joinery, tolerance, kinematic, and ecological habitat orders.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders"
     },
     "modules/api/src/phi_works/orders/parametric/index": {
@@ -211,7 +645,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Exact engineering, tolerance, thread, lumber, kinematic, and habitat order engines.",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "src.phi_works.orders.parametric"
     },
     "modules/index": {
@@ -223,20 +657,8 @@
       "kicker": "phi-WORKS • orders",
       "description": "API summary for phi_WORKS.orders:",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Modules"
-    },
-    "process/index": {
-      "id": "process/index",
-      "docname": "process/index",
-      "type": "article",
-      "title": "Gathering, Plate Capture & Parametric Process",
-      "url": "https://phi-WORKS.github.io/orders/process/",
-      "kicker": "phi-WORKS • orders",
-      "description": "phi-WORKS/orders runs the exact 6-stage Orders Protocol v1.0 shared across all five phi ARCHITECT organizations:",
-      "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
-      "image_alt": "Gathering, Plate Capture & Parametric Process"
     },
     "studies/index": {
       "id": "studies/index",
@@ -245,11 +667,54 @@
       "title": "Engineering, Tolerance & Habitat Studies",
       "url": "https://phi-WORKS.github.io/orders/studies/",
       "kicker": "phi-WORKS • orders",
-      "description": "phi_works.orders.ISO_METRIC_THREADS provides exact millimeter dimensions consumable directly by FreeCAD scripts in phi-WORKS/maker:",
-      "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "hero_kicker": "3 Executable Studies",
+      "description": "Three executable fabrication and habitat reference studies for FreeCAD maker and site planning: ISO metric threads & Renard R-series, Yeomans Scale of Permanence, and NIST PS 20 lumber & joinery.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
-      "image_alt": "Fabrication and Habitat Orders SVG Plate"
+      "image_alt": "Engineering, Tolerance & Habitat Studies"
+    },
+    "studies/iso-metric-threads/index": {
+      "id": "studies/iso-metric-threads/index",
+      "docname": "studies/iso-metric-threads/index",
+      "type": "article",
+      "title": "ISO Metric Coarse Threads (M3–M16) & Renard Preferred Numbers",
+      "url": "https://phi-WORKS.github.io/orders/studies/iso-metric-threads/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "ISO 261 / ISO 3 · Tap Drills · FreeCAD maker Spec",
+      "description": "Exact millimeter thread pitches, tap drills, clearance holes, and hex flats for M3–M16 hardware alongside ISO 3 Renard geometric preferred-number progressions.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/fabrication_habitat_orders.svg",
+      "image_alt": "ISO Metric Coarse Threads (M3–M16) & Renard Preferred Numbers"
+    },
+    "studies/lumber-joinery-modularity/index": {
+      "id": "studies/lumber-joinery-modularity/index",
+      "docname": "studies/lumber-joinery-modularity/index",
+      "type": "article",
+      "title": "NIST PS 20 Lumber Modularity, Fits & Kigumi Joinery",
+      "url": "https://phi-WORKS.github.io/orders/studies/lumber-joinery-modularity/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "Nominal vs. Dressed Timber · 16”/24” Modules · ISO 286",
+      "description": "Pairs exact NIST PS 20 nominal-to-dressed timber dimensions and 4’×8’ sheet modularity with ISO 286 limit fits and Japanese kigumi mortise-and-tenon joinery.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/study_lumber-joinery-modularity.svg",
+      "image_alt": "NIST PS 20 Lumber Modularity, Fits & Kigumi Joinery"
+    },
+    "studies/yeomans-permanence/index": {
+      "id": "studies/yeomans-permanence/index",
+      "docname": "studies/yeomans-permanence/index",
+      "type": "article",
+      "title": "Yeomans Scale of Permanence & Brand 6S Alignment",
+      "url": "https://phi-WORKS.github.io/orders/studies/yeomans-permanence/",
+      "kicker": "phi-WORKS • orders",
+      "hero_kicker": "8 Keyline Layers · Climate → Landform → Water → Soil",
+      "description": "Maps P. A. Yeomans’s 8-tier Keyline landscape stewardship hierarchy directly onto Stewart Brand’s 6S shearing layers and Holonica architectural organs.",
+      "description_source": "meta",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
+      "image": "https://phi-WORKS.github.io/orders/_static/images/plates/study_yeomans-permanence.svg",
+      "image_alt": "Yeomans Scale of Permanence & Brand 6S Alignment"
     },
     "todos/index": {
       "id": "todos/index",
@@ -259,7 +724,7 @@
       "url": "https://phi-WORKS.github.io/orders/todos/",
       "kicker": "phi-WORKS • orders",
       "description_source": "empty",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Todos"
     },
     "usage/index": {
@@ -271,7 +736,7 @@
       "kicker": "phi-WORKS • orders",
       "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
       "description_source": "fallback",
-      "emblem": "https://phi-WORKS.github.io/orders/_static/logo.png",
+      "emblem": "https://phi-WORKS.github.io/orders/_static/medallion.svg",
       "image_alt": "Usage"
     }
   },
